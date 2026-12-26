@@ -1,0 +1,22 @@
+{
+  "required_files": [
+    "投标函",
+    "报价",
+    "营业执照",
+    "授权委托"
+  ],
+  "required_terms": [
+    "项目名称：示例项目",
+    "投标人名称：示例公司"
+  ],
+  "consistency_checks": [
+    {
+      "label": "项目名称",
+      "expected": "示例项目"
+    },
+    {
+      "label": "投标人名称",
+      "expected": "示例公司"
+    }
+  ]
+}
